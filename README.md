@@ -66,7 +66,12 @@
 ```
 beatsaver-style-highlight.user.js   # 油猴脚本本体
 README.md                           # 本文件（中文 / English）
+LICENSE                             # MIT 许可证
 ```
+
+### 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
 
 ---
 
@@ -131,4 +136,9 @@ Manual install (offline fallback): Tampermonkey icon → **Dashboard** → **+**
 ```
 beatsaver-style-highlight.user.js   # Tampermonkey userscript
 README.md                           # This file (Chinese / English)
+LICENSE                             # MIT License
 ```
+
+### License
+
+Released under the [MIT License](LICENSE).
