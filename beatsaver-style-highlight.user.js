@@ -2,10 +2,11 @@
 // @name         BeatSaver Style Highlight Gradient
 // @name:zh-CN   BeatSaver 风格高亮渐变
 // @namespace    http://tampermonkey.net/
-// @version      2.3
+// @version      2.4
 // @description  Highlight BeatSaver search-result cards by a selected STYLE tag: overlay an original-color-to-pink gradient on the left color bar. Persists your choice and switches instantly without reloading.
 // @description:zh-CN  在 BeatSaver 搜索结果的筛选栏中单选或取消一个 STYLE 标签，为带该标签的谱面左侧颜色条叠加原色到粉色的渐变；选择持久保存、切换即时生效
 // @author       GakkiOvO
+// @license      MIT
 // @match        https://beatsaver.com/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=beatsaver.com
 // @homepageURL  https://github.com/GakkiOvO/beatsaver-style-highlight
